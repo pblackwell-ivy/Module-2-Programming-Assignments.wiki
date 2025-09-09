@@ -5,6 +5,8 @@ An object's data and methods can be accessed through the dot (.) operator via th
 * Objects are accessed via the object's reference variables which contain references to the objects.  
 
      ClassName objectRefVar;
+***
+
 
 A class is essentially a programmer-defined type.
 A class is a reference type, which means that a variable of the class type can reference an instance of the class.
@@ -23,7 +25,6 @@ Circle myCircle = new Circle(); // combines 1 & 2 into one statement
 # Static vs. Instance
 Example from video
 
-***
 
 public class Circle2 {
      double radius;  // every object gets its own copy of radius
@@ -32,7 +33,4 @@ public class Circle2 {
                                       // e.g., a static variable to count the number of objects
 
 }
-***
-
-***
 
