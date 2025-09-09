@@ -27,9 +27,9 @@ Circle myCircle = new Circle(); // combines 1 & 2 into one statement
 Example from video
 
 *** 
-public class Circle2 {
-     double radius;  // every object gets its own copy of radius
-     static int numberOfObjects = 0;  // numberOfObjects is shared amongst all of the objects of the class - only one copy of it          
+    public class Circle2 {
+       double radius;  // every object gets its own copy of radius
+       static int numberOfObjects = 0;  // numberOfObjects is shared amongst all of the objects of the class - only one copy of it          
                                       // regardless of whether there is 0 or multiple objects of class Circle2
                                       // e.g., a static variable to count the number of objects
 
