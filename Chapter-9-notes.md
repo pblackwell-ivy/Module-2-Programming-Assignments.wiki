@@ -4,7 +4,9 @@ An object's data and methods can be accessed through the dot (.) operator via th
 * Newly created objects are allocated in the memory.  They can be accessed via reference variables. 
 * Objects are accessed via the object's reference variables which contain references to the objects.  
 
+***
      ClassName objectRefVar;
+
 ***
 
 
@@ -19,13 +21,12 @@ ClassName objectRefVar = newClassName(); // Syntax to combine declaration of an 
 
 Circle myCircle = new Circle(); // combines 1 & 2 into one statement
 
-
-***
+*** 
 
 # Static vs. Instance
 Example from video
 
-
+*** 
 public class Circle2 {
      double radius;  // every object gets its own copy of radius
      static int numberOfObjects = 0;  // numberOfObjects is shared amongst all of the objects of the class - only one copy of it          
@@ -33,4 +34,4 @@ public class Circle2 {
                                       // e.g., a static variable to count the number of objects
 
 }
-
+*** 
