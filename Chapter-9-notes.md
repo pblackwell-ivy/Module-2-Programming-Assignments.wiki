@@ -6,13 +6,10 @@ An object's data and methods can be accessed through the dot (.) operator via th
 
 *** 
      ClassName objectRefVar;
-
 *** 
-
 
 A class is essentially a programmer-defined type.
 A class is a reference type, which means that a variable of the class type can reference an instance of the class.
-
 *** 
      1.      Circle myCircle;  // the variable myCircle can reference a Circle object.
      2.      myCircle = new Circle(); // creates an object and assigns its reference to myCircle
